@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Nexus Hub</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_booster">Booster</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="action_play">JUGAR</string>
+    <string name="action_assign">ASIGNAR</string>
+    <string name="action_add">Añadir</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_search">Buscar</string>
+    <string name="action_open_panel">Abrir panel lateral</string>
+    <string name="action_optimize">Optimizar memoria</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_app_info">Info de app</string>
+    <string name="action_remove">Quitar del Hub</string>
+    <string name="action_hide">Ocultar</string>
+    <string name="action_restore">Restaurar</string>
+    <string name="panel_title">PANEL RÁPIDO</string>
+    <string name="panel_total_playtime">TIEMPO TOTAL DE JUEGO</string>
+    <string name="panel_recent_shortcuts">ACCESOS RECIENTES</string>
+    <string name="panel_system_tools">OPTIMIZACIÓN DEL SISTEMA</string>
+    <string name="home_continue_playing">CONTINUAR JUGANDO</string>
+    <string name="home_featured_library">TU BIBLIOTECA</string>
+    <string name="home_system_status">ESTADO DEL DISPOSITIVO</string>
+    <string name="library_title">Biblioteca</string>
+    <string name="library_search_hint">Buscar juegos o apps…</string>
+    <string name="library_add_sheet_title">Añadir apps al Hub</string>
+    <string name="booster_title">Game Booster</string>
+    <string name="settings_title">Ajustes</string>
+</resources>

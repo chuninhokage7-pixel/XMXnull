@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Hub",
+  "description": "Launcher y centro de juegos estilo Epic Games Store con funciones de Gaming Hub: biblioteca personalizable, seguimiento de tiempo de juego y Game Booster con telemetría real del dispositivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
